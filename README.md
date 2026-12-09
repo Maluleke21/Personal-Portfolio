@@ -1,6 +1,6 @@
 # Hlavutelo Maluleke | Portfolio
 
-I’m a data engineer and software developer based in Johannesburg. This portfolio showcases my work in healthcare analytics, fitness software, and web development.
+I’m a data engineer and software developer based in Johannesburg. This portfolio showcases my work in data engineering, AI infrastructure, fintech prototypes, automation and full-stack development.
 
 [Live portfolio](https://maluleke.netlify.app/) · [Selected projects](https://maluleke.netlify.app/project) · [Résumé](https://maluleke.netlify.app/resume)
 
@@ -8,9 +8,12 @@ I’m a data engineer and software developer based in Johannesburg. This portfol
 
 | Project | What I built |
 | --- | --- |
-| Healthcare_DB | A Python pipeline that cleans CDC healthcare records, loads them into PostgreSQL, and supports analysis in Jupyter. |
-| FitForge | A mobile-first app for planning workouts, tracking nutrition, and reviewing progress. |
-| Fredrose Security Services | A responsive React and TypeScript website for a security company in Malamulele. |
+| [VUTIVI](https://github.com/Maluleke21/VUTIVI) | Financial intelligence and RAG platform in development; local scaffold and planned architecture. |
+| [Job Application MCP](https://github.com/Maluleke21/job-apply-mcp) | Python MCP server and scheduled vacancy discovery and application workflows. |
+| PayDawg | Stablecoin checkout testnet prototype; private source. |
+| [Healthcare_DB](https://github.com/Maluleke21/healthcare_db-etl-pipeline) | Python CDC healthcare ETL pipeline with PostgreSQL and Jupyter. |
+| [FikelaXFit](https://fitforge-web-9td2.onrender.com) | Mobile-first fitness application with React, Express, Better Auth and PostgreSQL; private source. |
+| Fredrose Security Services | Responsive React and TypeScript website; private source. |
 
 ## Run locally
 
